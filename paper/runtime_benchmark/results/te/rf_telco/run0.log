@@ -1,0 +1,16 @@
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2813794
+Academic license 2813794 - for non-commercial use only - registered to bi___@kcl.ac.uk
+56.68092632293701 10000.0
+/cephfs/volumes/hpc_data_usr/k21189355/51cead75-d438-4b7d-b782-7aa1969e3c73/forest-distillation/paper/other_methods/tree_extract/methods.py:746: SparseEfficiencyWarning: splu converted its input to CSC format
+  LU = splu(I_lambda + XtX)
+62.9916729927063 4941.713361323833
+59.29443597793579 2442.05309454865
+59.90844678878784 1206.792640639329
+66.61849308013916 596.3623316594643
+73.4493055343628 294.705170255181
+62.671239137649536 145.63484775012444
+64.15394330024719 71.96856730011521
+70.79141402244568 35.564803062231285
+66.5853168964386 17.57510624854792

@@ -1,0 +1,17 @@
+srun: Step created for StepId=37493138.3
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2813794
+Academic license 2813794 - for non-commercial use only - registered to bi___@kcl.ac.uk
+3.1546778678894043 10000.0
+3.0199458599090576 4941.713361323833
+3.112826108932495 2442.05309454865
+/cephfs/volumes/hpc_data_usr/k21189355/51cead75-d438-4b7d-b782-7aa1969e3c73/forest-distillation/paper/other_methods/tree_extract/methods.py:746: SparseEfficiencyWarning: splu converted its input to CSC format
+  LU = splu(I_lambda + XtX)
+3.3766283988952637 1206.792640639329
+4.361435890197754 596.3623316594643
+3.420738458633423 294.705170255181
+3.486966609954834 145.63484775012444
+10.494965076446533 71.96856730011521
+7.240511178970337 35.564803062231285
+10.912229537963867 17.57510624854792

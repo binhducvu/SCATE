@@ -1,0 +1,5 @@
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-09-24T22:58:46.301] error: *** STEP 37448431.5 ON erc-hpc-comp002 CANCELLED AT 2026-09-24T22:58:46 DUE to SIGNAL Killed ***
+srun: error: erc-hpc-comp002: task 0: Killed

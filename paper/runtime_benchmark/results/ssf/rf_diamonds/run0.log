@@ -1,0 +1,2 @@
+[2026-09-24T16:53:33.190] error: Detected 1 oom_kill event in StepId=37448431.1. Some of the step tasks have been OOM Killed.
+srun: error: erc-hpc-comp002: task 0: Out Of Memory

@@ -1,0 +1,2 @@
+host=erc-hpc-comp022 cpu=AMD EPYC 7702 64-Core Processor start=2026-09-24T16:14:46+01:00
+end=2026-09-24T18:41:33+01:00

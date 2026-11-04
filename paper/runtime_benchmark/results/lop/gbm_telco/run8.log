@@ -1,0 +1,385 @@
+srun: Step created for StepId=37493124.49
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.0694943]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.6973
+  atp  0.6973 AddTree with 1 trees and base_scores [0.283113]
+  at   0.7348 AddTree with 1 trees and base_scores [0.0694943]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6989
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.336121]
+  at   0.6973 AddTree with 1 trees and base_scores [0.283113]
+mvalid 0.7031
+  atp  0.7031
+  at   0.6832
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.268437]
+  at   0.6591 AddTree with 1 trees and base_scores [0.336121]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.117225]
+  at   0.6591 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.283853]
+  at   0.6591 AddTree with 1 trees and base_scores [0.117225]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7031
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.222118]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.5000
+  atp  0.5000
+  at   0.6941
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.222118]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.268437]
+  at   0.5000 AddTree with 1 trees and base_scores [0.225732]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.0694943]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.6973
+  atp  0.6973 AddTree with 1 trees and base_scores [0.283113]
+  at   0.7348 AddTree with 1 trees and base_scores [0.0694943]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6989
+mtrain 0.6978
+  atp  0.6978 AddTree with 1 trees and base_scores [0.140242]
+  at   0.6973 AddTree with 1 trees and base_scores [0.283113]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6832
+mtrain 0.7030
+  atp  0.7030 AddTree with 1 trees and base_scores [0.24116]
+  at   0.6978 AddTree with 1 trees and base_scores [0.140242]
+mvalid 0.7041
+  atp  0.7041
+  at   0.6832
+mtrain 0.7060
+  atp  0.7060 AddTree with 1 trees and base_scores [0.357173]
+  at   0.7030 AddTree with 1 trees and base_scores [0.24116]
+mvalid 0.7089
+  atp  0.7089
+  at   0.7041
+mtrain 0.7060
+  atp  0.6559 AddTree with 1 trees and base_scores [0.268437]
+  at   0.7060 AddTree with 1 trees and base_scores [0.357173]
+mvalid 0.6923
+  atp  0.6923
+  at   0.7089
+mtrain 0.7060
+  atp  0.7060 AddTree with 1 trees and base_scores [0.353605]
+  at   0.6559 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7089
+  atp  0.7089
+  at   0.6923
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.283863]
+  at   0.7060 AddTree with 1 trees and base_scores [0.353605]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7089
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.222118]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.5000
+  atp  0.5000
+  at   0.6941
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.222118]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.268437]
+  at   0.5000 AddTree with 1 trees and base_scores [0.225732]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.0694943]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.6973
+  atp  0.6973 AddTree with 1 trees and base_scores [0.283113]
+  at   0.7348 AddTree with 1 trees and base_scores [0.0694943]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6989
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.336121]
+  at   0.6973 AddTree with 1 trees and base_scores [0.283113]
+mvalid 0.7031
+  atp  0.7031
+  at   0.6832
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.268437]
+  at   0.6591 AddTree with 1 trees and base_scores [0.336121]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.117225]
+  at   0.6591 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.283853]
+  at   0.6591 AddTree with 1 trees and base_scores [0.117225]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7031
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.0694943]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.6973
+  atp  0.6973 AddTree with 1 trees and base_scores [0.283113]
+  at   0.7348 AddTree with 1 trees and base_scores [0.0694943]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6989
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.336121]
+  at   0.6973 AddTree with 1 trees and base_scores [0.283113]
+mvalid 0.7031
+  atp  0.7031
+  at   0.6832
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.268437]
+  at   0.6591 AddTree with 1 trees and base_scores [0.336121]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.6591
+  atp  0.6591 AddTree with 1 trees and base_scores [0.117225]
+  at   0.6591 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7031
+  atp  0.7031
+  at   0.7031
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.283853]
+  at   0.6591 AddTree with 1 trees and base_scores [0.117225]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7031
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.222118]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.5000
+  atp  0.5000
+  at   0.6941
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.222118]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.268437]
+  at   0.5000 AddTree with 1 trees and base_scores [0.225732]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.075047]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.7199
+  atp  0.7199 AddTree with 1 trees and base_scores [0.0711314]
+  at   0.7348 AddTree with 1 trees and base_scores [0.075047]
+mvalid 0.6968
+  atp  0.6968
+  at   0.6989
+mtrain 0.7326
+  atp  0.7326 AddTree with 1 trees and base_scores [0.0690126]
+  at   0.7199 AddTree with 1 trees and base_scores [0.0711314]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6968
+mtrain 0.7333
+  atp  0.7333 AddTree with 1 trees and base_scores [0.0695069]
+  at   0.7326 AddTree with 1 trees and base_scores [0.0690126]
+mvalid 0.6976
+  atp  0.6976
+  at   0.6989
+mtrain 0.7408
+  atp  0.7408 AddTree with 1 trees and base_scores [0.342868]
+  at   0.7333 AddTree with 1 trees and base_scores [0.0695069]
+mvalid 0.7245
+  atp  0.7245
+  at   0.6976
+mtrain 0.6908
+  atp  0.6559 AddTree with 1 trees and base_scores [0.268437]
+  at   0.7408 AddTree with 1 trees and base_scores [0.342868]
+mvalid 0.6923
+  atp  0.6923
+  at   0.7245
+mtrain 0.7408
+  atp  0.7408 AddTree with 1 trees and base_scores [0.336377]
+  at   0.6559 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7245
+  atp  0.7245
+  at   0.6923
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.28389]
+  at   0.7408 AddTree with 1 trees and base_scores [0.336377]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7245
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.222118]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.5000
+  atp  0.5000
+  at   0.6941
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.222118]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.268437]
+  at   0.5000 AddTree with 1 trees and base_scores [0.225732]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.5000
+  atp  0.5000 AddTree with 1 trees and base_scores [0.225732]
+  at   0.5000 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.5000
+  atp  0.5000
+  at   0.5000
+mtrain 0.6762
+  atp  0.6762 AddTree with 2 trees and base_scores [0.10056]
+  at   0.8678 AddTree with 100 trees and base_scores [0]
+mvalid 0.6844
+  atp  0.6844
+  at   0.6941
+mtrain 0.7348
+  atp  0.7348 AddTree with 1 trees and base_scores [0.0694943]
+  at   0.6762 AddTree with 2 trees and base_scores [0.10056]
+mvalid 0.6989
+  atp  0.6989
+  at   0.6844
+mtrain 0.6973
+  atp  0.6973 AddTree with 1 trees and base_scores [0.283113]
+  at   0.7348 AddTree with 1 trees and base_scores [0.0694943]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6989
+mtrain 0.6978
+  atp  0.6978 AddTree with 1 trees and base_scores [0.140242]
+  at   0.6973 AddTree with 1 trees and base_scores [0.283113]
+mvalid 0.6832
+  atp  0.6832
+  at   0.6832
+mtrain 0.7030
+  atp  0.7030 AddTree with 1 trees and base_scores [0.24116]
+  at   0.6978 AddTree with 1 trees and base_scores [0.140242]
+mvalid 0.7041
+  atp  0.7041
+  at   0.6832
+mtrain 0.7060
+  atp  0.7060 AddTree with 1 trees and base_scores [0.357173]
+  at   0.7030 AddTree with 1 trees and base_scores [0.24116]
+mvalid 0.7089
+  atp  0.7089
+  at   0.7041
+mtrain 0.7060
+  atp  0.6559 AddTree with 1 trees and base_scores [0.268437]
+  at   0.7060 AddTree with 1 trees and base_scores [0.357173]
+mvalid 0.6923
+  atp  0.6923
+  at   0.7089
+mtrain 0.7060
+  atp  0.7060 AddTree with 1 trees and base_scores [0.353605]
+  at   0.6559 AddTree with 1 trees and base_scores [0.268437]
+mvalid 0.7089
+  atp  0.7089
+  at   0.6923
+mtrain 0.7190
+  atp  0.7190 AddTree with 1 trees and base_scores [0.283863]
+  at   0.7060 AddTree with 1 trees and base_scores [0.353605]
+mvalid 0.7243
+  atp  0.7243
+  at   0.7089

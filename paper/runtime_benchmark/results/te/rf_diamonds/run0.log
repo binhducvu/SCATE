@@ -1,0 +1,20 @@
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2813794
+Academic license 2813794 - for non-commercial use only - registered to bi___@kcl.ac.uk
+/cephfs/volumes/hpc_data_usr/k21189355/51cead75-d438-4b7d-b782-7aa1969e3c73/forest-distillation/paper/other_methods/tree_extract/methods.py:746: SparseEfficiencyWarning: splu converted its input to CSC format
+  LU = splu(I_lambda + XtX)
+611.854864358902 10000.0
+671.585123538971 4941.713361323833
+719.1059713363647 2442.05309454865
+599.8315222263336 1206.792640639329
+839.7996234893799 596.3623316594643
+1196.8820960521698 294.705170255181
+1622.253568649292 145.63484775012444
+2004.5796089172363 71.96856730011521
+1403.3747537136078 35.564803062231285
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-09-24T17:12:32.628] error: *** STEP 37493137.0 ON erc-hpc-comp025 CANCELLED AT 2026-09-24T17:12:32 DUE to SIGNAL Killed ***
+srun: error: erc-hpc-comp025: task 0: Killed

@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.venv
+*:Zone.Identifier
+.vscode
+.DS_Store
+paper/other_methods/lop/lop_env/
+paper/other_methods/lop/lop_compress
+devcontainer.json
+*.python-version

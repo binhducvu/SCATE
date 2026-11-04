@@ -1,0 +1,499 @@
+mtrain 0.0122
+  atp  0.0122 AddTree with 28 trees and base_scores [-2.91587e-05]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0151
+  atp  0.0151
+  at   0.0142
+mtrain 0.0124
+  atp  0.0124 AddTree with 28 trees and base_scores [-0.187788]
+  at   0.0122 AddTree with 28 trees and base_scores [-2.91587e-05]
+mvalid 0.0153
+  atp  0.0153
+  at   0.0151
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0129
+  atp  0.0129 AddTree with 28 trees and base_scores [1.20822]
+  at   0.0124 AddTree with 28 trees and base_scores [-0.187788]
+mvalid 0.0151
+  atp  0.0151
+  at   0.0153
+mtrain 0.0129
+  atp  0.0129 AddTree with 26 trees and base_scores [1.21477]
+  at   0.0129 AddTree with 28 trees and base_scores [1.20822]
+mvalid 0.0153
+  atp  0.0153
+  at   0.0151
+mtrain 0.0128
+  atp  0.0128 AddTree with 26 trees and base_scores [0.577191]
+  at   0.0129 AddTree with 26 trees and base_scores [1.21477]
+mvalid 0.0152
+  atp  0.0152
+  at   0.0153
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0138
+  atp  0.0138 AddTree with 26 trees and base_scores [1.29594]
+  at   0.0128 AddTree with 26 trees and base_scores [0.577191]
+mvalid 0.0153
+  atp  0.0153
+  at   0.0152
+mtrain 0.0153
+  atp  0.0153 AddTree with 14 trees and base_scores [-0.000531281]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0171
+  atp  0.0171
+  at   0.0142
+mtrain 0.0150
+  atp  0.0150 AddTree with 14 trees and base_scores [0.02505]
+  at   0.0153 AddTree with 14 trees and base_scores [-0.000531281]
+mvalid 0.0169
+  atp  0.0169
+  at   0.0171
+mtrain 0.0152
+  atp  0.0152 AddTree with 13 trees and base_scores [0.111347]
+  at   0.0150 AddTree with 14 trees and base_scores [0.02505]
+mvalid 0.0171
+  atp  0.0171
+  at   0.0169
+mtrain 0.0153
+  atp  0.0153 AddTree with 13 trees and base_scores [0.12674]
+  at   0.0152 AddTree with 13 trees and base_scores [0.111347]
+mvalid 0.0172
+  atp  0.0172
+  at   0.0171
+mtrain 0.0152
+  atp  0.0152 AddTree with 13 trees and base_scores [0.254215]
+  at   0.0153 AddTree with 13 trees and base_scores [0.12674]
+mvalid 0.0171
+  atp  0.0171
+  at   0.0172
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0155
+  atp  0.0155 AddTree with 13 trees and base_scores [1.48609]
+  at   0.0152 AddTree with 13 trees and base_scores [0.254215]
+mvalid 0.0171
+  atp  0.0171
+  at   0.0171
+mtrain 0.0159
+  atp  0.0159 AddTree with 12 trees and base_scores [1.51869]
+  at   0.0155 AddTree with 13 trees and base_scores [1.48609]
+mvalid 0.0172
+  atp  0.0172
+  at   0.0171
+mtrain 0.0156
+  atp  0.0156 AddTree with 12 trees and base_scores [1.23542]
+  at   0.0159 AddTree with 12 trees and base_scores [1.51869]
+mvalid 0.0171
+  atp  0.0171
+  at   0.0172
+mtrain 0.0155
+  atp  0.0155 AddTree with 12 trees and base_scores [0.963295]
+  at   0.0156 AddTree with 12 trees and base_scores [1.23542]
+mvalid 0.0172
+  atp  0.0172
+  at   0.0171
+mtrain 0.0159
+  atp  0.0159 AddTree with 12 trees and base_scores [0.905329]
+  at   0.0155 AddTree with 12 trees and base_scores [0.963295]
+mvalid 0.0172
+  atp  0.0172
+  at   0.0172
+mtrain 0.0157
+  atp  0.0157 AddTree with 12 trees and base_scores [0.871556]
+  at   0.0159 AddTree with 12 trees and base_scores [0.905329]
+mvalid 0.0172
+  atp  0.0172
+  at   0.0172
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0154
+  atp  0.0154 AddTree with 12 trees and base_scores [1.56773]
+  at   0.0157 AddTree with 12 trees and base_scores [0.871556]
+mvalid 0.0173
+  atp  0.0173
+  at   0.0172
+mtrain 0.0114
+  atp  0.0114 AddTree with 37 trees and base_scores [0.000147528]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0146
+  atp  0.0146
+  at   0.0142
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0129
+  atp  0.0129 AddTree with 37 trees and base_scores [1.01928]
+  at   0.0114 AddTree with 37 trees and base_scores [0.000147528]
+mvalid 0.0146
+  atp  0.0146
+  at   0.0146
+mtrain 0.0129
+  atp  0.0129 AddTree with 37 trees and base_scores [1.02]
+  at   0.0129 AddTree with 37 trees and base_scores [1.01928]
+mvalid 0.0146
+  atp  0.0146
+  at   0.0146
+mtrain 0.0129
+  atp  0.0129 AddTree with 37 trees and base_scores [1.31721]
+  at   0.0129 AddTree with 37 trees and base_scores [1.02]
+mvalid 0.0146
+  atp  0.0146
+  at   0.0146
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0127
+  atp  0.0127 AddTree with 37 trees and base_scores [1.1607]
+  at   0.0129 AddTree with 37 trees and base_scores [1.31721]
+mvalid 0.0146
+  atp  0.0146
+  at   0.0146
+mtrain 0.0177
+  atp  0.0177 AddTree with 9 trees and base_scores [-0.000347247]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0191
+  atp  0.0191
+  at   0.0142
+mtrain 0.0177
+  atp  0.0177 AddTree with 9 trees and base_scores [0.0364219]
+  at   0.0177 AddTree with 9 trees and base_scores [-0.000347247]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0191
+mtrain 0.0175
+  atp  0.0175 AddTree with 7 trees and base_scores [0.013487]
+  at   0.0177 AddTree with 9 trees and base_scores [0.0364219]
+mvalid 0.0193
+  atp  0.0193
+  at   0.0192
+mtrain 0.0174
+  atp  0.0174 AddTree with 7 trees and base_scores [0.0199336]
+  at   0.0175 AddTree with 7 trees and base_scores [0.013487]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0193
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0176
+  atp  0.0176 AddTree with 7 trees and base_scores [1.1518]
+  at   0.0174 AddTree with 7 trees and base_scores [0.0199336]
+mvalid 0.0190
+  atp  0.0190
+  at   0.0192
+mtrain 0.0181
+  atp  0.0181 AddTree with 7 trees and base_scores [1.13769]
+  at   0.0176 AddTree with 7 trees and base_scores [1.1518]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0190
+mtrain 0.0180
+  atp  0.0180 AddTree with 7 trees and base_scores [1.0928]
+  at   0.0181 AddTree with 7 trees and base_scores [1.13769]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0192
+mtrain 0.0177
+  atp  0.0177 AddTree with 7 trees and base_scores [1.117]
+  at   0.0180 AddTree with 7 trees and base_scores [1.0928]
+mvalid 0.0193
+  atp  0.0193
+  at   0.0192
+mtrain 0.0178
+  atp  0.0178 AddTree with 7 trees and base_scores [1.13677]
+  at   0.0177 AddTree with 7 trees and base_scores [1.117]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0193
+mtrain 0.0177
+  atp  0.0177 AddTree with 7 trees and base_scores [1.09059]
+  at   0.0178 AddTree with 7 trees and base_scores [1.13677]
+mvalid 0.0192
+  atp  0.0192
+  at   0.0192
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0173
+  atp  0.0173 AddTree with 7 trees and base_scores [1.21316]
+  at   0.0177 AddTree with 7 trees and base_scores [1.09059]
+mvalid 0.0190
+  atp  0.0190
+  at   0.0192
+mtrain 0.0117
+  atp  0.0117 AddTree with 34 trees and base_scores [9.23321e-05]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0148
+  atp  0.0148
+  at   0.0142
+mtrain 0.0117
+  atp  0.0117 AddTree with 34 trees and base_scores [-0.218304]
+  at   0.0117 AddTree with 34 trees and base_scores [9.23321e-05]
+mvalid 0.0148
+  atp  0.0148
+  at   0.0148
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0129
+  atp  0.0129 AddTree with 34 trees and base_scores [1.39178]
+  at   0.0117 AddTree with 34 trees and base_scores [-0.218304]
+mvalid 0.0147
+  atp  0.0147
+  at   0.0148
+mtrain 0.0132
+  atp  0.0132 AddTree with 32 trees and base_scores [1.41978]
+  at   0.0129 AddTree with 34 trees and base_scores [1.39178]
+mvalid 0.0148
+  atp  0.0148
+  at   0.0147
+mtrain 0.0129
+  atp  0.0129 AddTree with 32 trees and base_scores [0.918311]
+  at   0.0132 AddTree with 32 trees and base_scores [1.41978]
+mvalid 0.0147
+  atp  0.0147
+  at   0.0148
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0133
+  atp  0.0133 AddTree with 32 trees and base_scores [1.42331]
+  at   0.0129 AddTree with 32 trees and base_scores [0.918311]
+mvalid 0.0148
+  atp  0.0148
+  at   0.0147
+mtrain 0.0136
+  atp  0.0136 AddTree with 22 trees and base_scores [-0.000318983]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0159
+  atp  0.0159
+  at   0.0142
+mtrain 0.0133
+  atp  0.0133 AddTree with 22 trees and base_scores [-0.241718]
+  at   0.0136 AddTree with 22 trees and base_scores [-0.000318983]
+mvalid 0.0157
+  atp  0.0157
+  at   0.0159
+mtrain 0.0136
+  atp  0.0136 AddTree with 22 trees and base_scores [-0.0833122]
+  at   0.0133 AddTree with 22 trees and base_scores [-0.241718]
+mvalid 0.0160
+  atp  0.0160
+  at   0.0157
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0139
+  atp  0.0139 AddTree with 22 trees and base_scores [1.10418]
+  at   0.0136 AddTree with 22 trees and base_scores [-0.0833122]
+mvalid 0.0159
+  atp  0.0159
+  at   0.0160
+mtrain 0.0139
+  atp  0.0139 AddTree with 21 trees and base_scores [1.102]
+  at   0.0139 AddTree with 22 trees and base_scores [1.10418]
+mvalid 0.0160
+  atp  0.0160
+  at   0.0159
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0137
+  atp  0.0137 AddTree with 21 trees and base_scores [1.07452]
+  at   0.0139 AddTree with 21 trees and base_scores [1.102]
+mvalid 0.0160
+  atp  0.0160
+  at   0.0160
+mtrain 0.0140
+  atp  0.0140 AddTree with 21 trees and base_scores [0.987787]
+  at   0.0137 AddTree with 21 trees and base_scores [1.07452]
+mvalid 0.0161
+  atp  0.0161
+  at   0.0160
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0139
+  atp  0.0139 AddTree with 21 trees and base_scores [1.13486]
+  at   0.0140 AddTree with 21 trees and base_scores [0.987787]
+mvalid 0.0158
+  atp  0.0158
+  at   0.0161
+mtrain 0.0262
+  atp  0.0262 AddTree with 2 trees and base_scores [0.0097932]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0269
+  atp  0.0269
+  at   0.0142
+mtrain 0.0271
+  atp  0.0271 AddTree with 2 trees and base_scores [0.00255691]
+  at   0.0262 AddTree with 2 trees and base_scores [0.0097932]
+mvalid 0.0284
+  atp  0.0284
+  at   0.0269
+mtrain 0.0269
+  atp  0.0269 AddTree with 2 trees and base_scores [0.00430991]
+  at   0.0271 AddTree with 2 trees and base_scores [0.00255691]
+mvalid 0.0281
+  atp  0.0281
+  at   0.0284
+mtrain 0.0255
+  atp  0.0255 AddTree with 2 trees and base_scores [0.00742963]
+  at   0.0269 AddTree with 2 trees and base_scores [0.00430991]
+mvalid 0.0260
+  atp  0.0260
+  at   0.0281
+mtrain 0.0272
+  atp  0.0272 AddTree with 2 trees and base_scores [0.269393]
+  at   0.0255 AddTree with 2 trees and base_scores [0.00742963]
+mvalid 0.0274
+  atp  0.0274
+  at   0.0260
+mtrain 0.0284
+  atp  0.0284 AddTree with 2 trees and base_scores [0.896127]
+  at   0.0272 AddTree with 2 trees and base_scores [0.269393]
+mvalid 0.0284
+  atp  0.0284
+  at   0.0274
+mtrain 0.0303
+  atp  0.0303 AddTree with 2 trees and base_scores [1.88613]
+  at   0.0284 AddTree with 2 trees and base_scores [0.896127]
+mvalid 0.0282
+  atp  0.0282
+  at   0.0284
+mtrain 0.0305
+  atp  0.0305 AddTree with 2 trees and base_scores [1.88222]
+  at   0.0303 AddTree with 2 trees and base_scores [1.88613]
+mvalid 0.0283
+  atp  0.0283
+  at   0.0282
+mtrain 0.0299
+  atp  0.0299 AddTree with 2 trees and base_scores [1.43697]
+  at   0.0305 AddTree with 2 trees and base_scores [1.88222]
+mvalid 0.0272
+  atp  0.0272
+  at   0.0283
+mtrain 0.0288
+  atp  0.0288 AddTree with 2 trees and base_scores [1.01665]
+  at   0.0299 AddTree with 2 trees and base_scores [1.43697]
+mvalid 0.0264
+  atp  0.0264
+  at   0.0272
+mtrain 0.0307
+  atp  0.0307 AddTree with 2 trees and base_scores [1.01507]
+  at   0.0288 AddTree with 2 trees and base_scores [1.01665]
+mvalid 0.0281
+  atp  0.0281
+  at   0.0264
+mtrain 0.0279
+  atp  0.0279 AddTree with 2 trees and base_scores [1.00009]
+  at   0.0307 AddTree with 2 trees and base_scores [1.01507]
+mvalid 0.0270
+  atp  0.0270
+  at   0.0281
+mtrain 0.0289
+  atp  0.0289 AddTree with 2 trees and base_scores [1.46179]
+  at   0.0279 AddTree with 2 trees and base_scores [1.00009]
+mvalid 0.0284
+  atp  0.0284
+  at   0.0270
+mtrain 0.0288
+  atp  0.0288 AddTree with 2 trees and base_scores [1.87147]
+  at   0.0289 AddTree with 2 trees and base_scores [1.46179]
+mvalid 0.0280
+  atp  0.0280
+  at   0.0284
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0095
+  atp  0.0095 AddTree with 100 trees and base_scores [1.20203]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0142
+  atp  0.0142
+  at   0.0142
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0099
+  atp  0.0099 AddTree with 100 trees and base_scores [1.21206]
+  at   0.0095 AddTree with 100 trees and base_scores [1.20203]
+mvalid 0.0143
+  atp  0.0143
+  at   0.0142
+mtrain 0.0218
+  atp  0.0218 AddTree with 4 trees and base_scores [0.0011567]
+  at   0.0103 AddTree with 100 trees and base_scores [0]
+mvalid 0.0224
+  atp  0.0224
+  at   0.0142
+mtrain 0.0219
+  atp  0.0219 AddTree with 4 trees and base_scores [0.000449391]
+  at   0.0218 AddTree with 4 trees and base_scores [0.0011567]
+mvalid 0.0224
+  atp  0.0224
+  at   0.0224
+mtrain 0.0224
+  atp  0.0224 AddTree with 4 trees and base_scores [0.00108542]
+  at   0.0219 AddTree with 4 trees and base_scores [0.000449391]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0224
+mtrain 0.0222
+  atp  0.0222 AddTree with 4 trees and base_scores [0.0368844]
+  at   0.0224 AddTree with 4 trees and base_scores [0.00108542]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0227
+mtrain 0.0220
+  atp  0.0220 AddTree with 4 trees and base_scores [0.0623098]
+  at   0.0222 AddTree with 4 trees and base_scores [0.0368844]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0227
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+mtrain 0.0220
+  atp  0.0220 AddTree with 4 trees and base_scores [0.0573673]
+  at   0.0220 AddTree with 4 trees and base_scores [0.0623098]
+mvalid 0.0228
+  atp  0.0228
+  at   0.0227
+mtrain 0.0220
+  atp  0.0220 AddTree with 4 trees and base_scores [0.276256]
+  at   0.0220 AddTree with 4 trees and base_scores [0.0573673]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0228
+mtrain 0.0220
+  atp  0.0220 AddTree with 4 trees and base_scores [0.0614915]
+  at   0.0220 AddTree with 4 trees and base_scores [0.276256]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0227
+mtrain 0.0220
+  atp  0.0220 AddTree with 4 trees and base_scores [0.0550581]
+  at   0.0220 AddTree with 4 trees and base_scores [0.0614915]
+mvalid 0.0227
+  atp  0.0227
+  at   0.0227
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+WARNING: weights of target 0 not updated, combined model might fail
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-09-25T00:52:17.173] error: *** STEP 37448423.9 ON erc-hpc-comp024 CANCELLED AT 2026-09-25T00:52:17 DUE to SIGNAL Killed ***
+srun: error: erc-hpc-comp024: task 0: Killed
